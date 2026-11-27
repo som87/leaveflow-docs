@@ -76,6 +76,10 @@ LeaveFlow PTO enforces server-side privacy and role-based access controls (`src/
   - Ephemeral `handoff-guard:*` entries expire after 5 minutes and are periodically pruned (`pruneExpiredGuardKeys`) during scheduled and manual OOO sweeps.
 - **Deletion on Uninstall:**
   - Uninstalling LeaveFlow PTO from a Jira Cloud site immediately revokes all app permissions and triggers Atlassian Forge's tenant storage deprovisioning lifecycle in accordance with Atlassian Cloud's Forge data deletion policies.
+- **Automated GDPR Reporting, Rectification & Erasure (`report:personal-data`):**
+  - LeaveFlow PTO runs a daily scheduled privacy check (`leaveflow-privacy-sync`) using Atlassian Forge's Personal Data Reporting API (`privacy.reportPersonalData`).
+  - If an Atlassian account has updated profile details (`status: "updated"`), LeaveFlow refreshes stored display names and avatar URLs from Jira Cloud.
+  - If an Atlassian account is closed/erased (`status: "closed"`), LeaveFlow automatically deletes the closed user's leave requests and OOO rule, strips their references from policy mappings and backup/reviewer fields, and anonymizes handoff audit log entries.
 - **Administrator & Data Subject Requests:**
   - Jira Site Admins can delete company holidays, remove custom leave types, update or clear user region and Line Manager mappings, disable OOO rules, and cancel leave requests directly within LeaveFlow PTO.
   - For formal privacy inquiries, GDPR/CCPA data subject access or erasure guidance, or post-uninstall verification questions, contact `staffnotes.help@gmail.com` or open a request through our Support workflow (`docs/SUPPORT.md`).
