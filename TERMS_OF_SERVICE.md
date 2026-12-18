@@ -3,7 +3,7 @@
 **Effective Date:** November 26, 2026  
 **Product:** LeaveFlow PTO (`LeaveFlow PTO & OOO`) for Jira Cloud  
 **Forge App ID:** `ari:cloud:ecosystem::app/9080f547-7210-4d6b-b5ea-c27e3c4a63b5`  
-**Licensor / Vendor:** `Buddhadeb Mukherjee` (`staffnotes.help@gmail.com`)
+**Licensor / Vendor:** `Buddhadeb Mukherjee` (`support@workcraftapps.in`)
 
 ---
 
