@@ -1,7 +1,7 @@
 # LeaveFlow PTO — Documentation & User Guide
 
 **Product:** LeaveFlow PTO (`LeaveFlow PTO & OOO`) for Jira Cloud  
-**Publisher:** Buddhadeb Mukherjee (`staffnotes.help@gmail.com`)  
+**Publisher:** Buddhadeb Mukherjee (`support@workcraftapps.in`)  
 **Platform:** Atlassian Forge (`Runs on Atlassian` — Zero External Egress)
 
 **LeaveFlow PTO** is a 3-in-1 native Atlassian Forge app for Jira Cloud combining team PTO & half-day leave management, automated Out-of-Office (OOO) Jira issue reassignment, and Scrum/Kanban sprint capacity planning — with **zero external servers** and **zero external network egress**.
@@ -75,5 +75,6 @@ After installing LeaveFlow PTO, a Jira Site Admin (`ADMINISTER`) should open **A
 
 - **Runs on Atlassian (Zero-Egress):** Runs strictly on Atlassian Forge (`nodejs22.x`, UI Kit `render: native`, `@forge/kvs`) with zero external network calls.
 - [Privacy Policy](./PRIVACY_POLICY.md)
+- [Security Policy](./SECURITY_POLICY.md)
 - [Terms of Service (EULA)](./TERMS_OF_SERVICE.md)
 - [Support & Troubleshooting Guide](./SUPPORT.md)
