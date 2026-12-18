@@ -3,14 +3,14 @@
 **Product:** LeaveFlow PTO (`LeaveFlow PTO & OOO`) for Jira Cloud  
 **Forge App ID:** `ari:cloud:ecosystem::app/9080f547-7210-4d6b-b5ea-c27e3c4a63b5`  
 **Publisher / Vendor:** `Buddhadeb Mukherjee`  
-**Support Contact:** `staffnotes.help@gmail.com`
+**Support Contact:** `support@workcraftapps.in`
 
 ---
 
 ## 1. Atlassian Marketplace Support Workflow & SLA Expectations
 
 ### 1.1 How to Report an Incident or Ask a Question
-1. **Submit a Ticket:** Email `staffnotes.help@gmail.com`.
+1. **Submit a Ticket:** Email `support@workcraftapps.in`.
 2. **Include Diagnostic Context** (no sensitive personal leave reasons required):
    - Jira Cloud site URL (e.g., `your-company.atlassian.net`) and Marketplace **SEN / Entitlement ID**
    - Installed LeaveFlow PTO version (visible under **Jira Administration -> Apps -> Manage apps**)
