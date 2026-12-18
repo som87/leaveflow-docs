@@ -4,7 +4,7 @@
 **App Name:** LeaveFlow PTO (`LeaveFlow PTO & OOO`)  
 **Platform:** Atlassian Forge (`nodejs22.x`, Native UI Kit `render: native`)  
 **Forge App ID:** `ari:cloud:ecosystem::app/9080f547-7210-4d6b-b5ea-c27e3c4a63b5`  
-**Publisher / Data Controller Contact:** `Buddhadeb Mukherjee` — `staffnotes.help@gmail.com`
+**Publisher / Data Controller Contact:** `Buddhadeb Mukherjee` (`Workcraft Apps`) — `support@workcraftapps.in`
 
 ---
 
@@ -82,4 +82,4 @@ LeaveFlow PTO enforces server-side privacy and role-based access controls (`src/
   - If an Atlassian account is closed/erased (`status: "closed"`), LeaveFlow automatically deletes the closed user's leave requests and OOO rule, strips their references from policy mappings and backup/reviewer fields, and anonymizes handoff audit log entries.
 - **Administrator & Data Subject Requests:**
   - Jira Site Admins can delete company holidays, remove custom leave types, update or clear user region and Line Manager mappings, disable OOO rules, and cancel leave requests directly within LeaveFlow PTO.
-  - For formal privacy inquiries, GDPR/CCPA data subject access or erasure guidance, or post-uninstall verification questions, contact `staffnotes.help@gmail.com` or open a request through our Support workflow (`docs/SUPPORT.md`).
+  - For formal privacy inquiries, GDPR/CCPA data subject access or erasure guidance, or post-uninstall verification questions, contact `support@workcraftapps.in` or open a request through our Support workflow (`docs/SUPPORT.md`). For security practices, encryption, RBAC, vulnerability SLAs, and incident response, see our [Security Policy](./SECURITY_POLICY.md).
